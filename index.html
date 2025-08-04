@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI RealEstate Finder - La tua ricerca immobiliare con AI</title>
+    <meta
+      name="description"
+      content="Trova gli immobili giusti in meno tempo, da tutti i portali. Scrivi quello che cerchi. Al resto ci pensa l'AI."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-brand">
+          <div class="nav-logo">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M3 12L5 10L12 3L19 10L21 12"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M5 12V19C5 19.5523 5.44772 20 6 20H9M19 12V19C19 19.5523 18.5523 20 18 20H15"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M9 20V16C9 15.4477 9.44772 15 10 15H14C14.5523 15 15 15.4477 15 16V20"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <span class="nav-title">AI RealEstate Finder</span>
+        </div>
+        <div class="nav-menu">
+          <a href="#features" class="nav-link">Funzionalità</a>
+          <a href="#benefits" class="nav-link">Vantaggi</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M3 12H21"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M3 6H21"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M3 18H21"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-background">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Floating Icons -->
+      <div class="floating-icon floating-icon-1">
+        <svg
+          width="48"
+          height="48"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M3 12L5 10L12 3L19 10L21 12"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M5 12V19C5 19.5523 5.44772 20 6 20H9M19 12V19C19 19.5523 18.5523 20 18 20H15"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </div>
+      <div class="floating-icon floating-icon-2">
+        <svg
+          width="40"
+          height="40"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="11"
+            cy="11"
+            r="8"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <path
+            d="M21 21L16.65 16.65"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </div>
+      <div class="floating-icon floating-icon-3">
+        <svg
+          width="32"
+          height="32"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <polygon
+            points="13,2 3,14 12,14 11,22 21,10 12,10 13,2"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text fade-in">
+          <h1 class="hero-title">
+            La tua prossima ricerca immobiliare
+            <span class="hero-highlight">comincia qui</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Trova gli immobili giusti in meno tempo, da tutti i portali.
+          </p>
+
+          <p class="hero-description">
+            Scrivi quello che cerchi. Al resto ci pensa l'AI.
+          </p>
+
+          <div class="hero-cta">
+            <button class="btn btn-cta">👉 Compila il questionario</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Cosa fa</h2>
+          <p class="section-subtitle">
+            Tutto quello che serve per semplificare la ricerca immobiliare
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-content">
+              <div class="benefit-icon">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <circle
+                    cx="11"
+                    cy="11"
+                    r="8"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M21 21L16.65 16.65"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="benefit-text">
+                <div class="benefit-title-wrapper">
+                  <svg
+                    class="check-icon"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 11.08V12A10 10 0 1 1 5.93 7.05"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M22 4L12 14.01L9 11.01"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <h3 class="benefit-title">
+                    Ricerca su più portali da una sola schermata
+                  </h3>
+                </div>
+                <p class="benefit-description">
+                  Non devi più aprire decine di siti diversi
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-content">
+              <div class="benefit-icon">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <polygon
+                    points="22,3 2,3 10,12.46 10,19 14,21 14,12.46 22,3"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="benefit-text">
+                <div class="benefit-title-wrapper">
+                  <svg
+                    class="check-icon"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 11.08V12A10 10 0 1 1 5.93 7.05"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M22 4L12 14.01L9 11.01"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <h3 class="benefit-title">Niente più filtri complicati</h3>
+                </div>
+                <p class="benefit-description">
+                  Descrivi quello che cerchi in linguaggio naturale
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-content">
+              <div class="benefit-icon">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 6H21L19 20H5L3 6Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M16 10V6A4 4 0 0 0 8 6V10"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="benefit-text">
+                <div class="benefit-title-wrapper">
+                  <svg
+                    class="check-icon"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 11.08V12A10 10 0 1 1 5.93 7.05"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M22 4L12 14.01L9 11.01"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <h3 class="benefit-title">
+                    Risultati ordinati per rilevanza
+                  </h3>
+                </div>
+                <p class="benefit-description">
+                  L'AI capisce le tue priorità e ordina di conseguenza
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-content">
+              <div class="benefit-icon">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="9"
+                    y="9"
+                    width="13"
+                    height="13"
+                    rx="2"
+                    ry="2"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M5 15H4A2 2 0 0 1 2 13V4A2 2 0 0 1 4 2H13A2 2 0 0 1 15 4V5"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+              <div class="benefit-text">
+                <div class="benefit-title-wrapper">
+                  <svg
+                    class="check-icon"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 11.08V12A10 10 0 1 1 5.93 7.05"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M22 4L12 14.01L9 11.01"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <h3 class="benefit-title">
+                    Riconoscimento automatico di annunci duplicati
+                  </h3>
+                </div>
+                <p class="benefit-description">
+                  Elimina automaticamente gli annunci ripetuti
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-content">
+              <div class="benefit-icon">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M12 2L2 7L12 12L22 7L12 2Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M2 17L12 22L22 17"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M2 12L12 17L22 12"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="benefit-text">
+                <div class="benefit-title-wrapper">
+                  <svg
+                    class="check-icon"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 11.08V12A10 10 0 1 1 5.93 7.05"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M22 4L12 14.01L9 11.01"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <h3 class="benefit-title">
+                    Interfaccia super semplice, zero curve di apprendimento
+                  </h3>
+                </div>
+                <p class="benefit-description">
+                  Così semplice che la usi subito senza bisogno di tutorial
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Section -->
+    <section class="why-section" id="benefits">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Perché provarla?</h2>
+          <p class="section-subtitle">
+            Progettata specificamente per i professionisti del real estate
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-content">
+              <div class="why-emoji">🎯</div>
+              <div class="why-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="10"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="2"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+              <h3 class="why-title">
+                Pensata per chi lavora nel settore immobiliare
+              </h3>
+              <p class="why-description">
+                Sviluppata ascoltando le esigenze reali di agenti e broker
+              </p>
+            </div>
+          </div>
+
+          <div class="why-card">
+            <div class="why-content">
+              <div class="why-emoji">🚀</div>
+              <div class="why-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4.5 16.5C-1.5 10.5 11 0 11 0S23.5 10.5 17.5 16.5C15 19 13 19 10.5 19C8 19 6 19 4.5 16.5Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M13.5 10.5L10.5 7.5"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M15 5L20 2L22 4L19 9"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M9 19L5 22L3 20L6 15"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+              <h3 class="why-title">Risparmia tempo ogni giorno</h3>
+              <p class="why-description">
+                Meno tempo sui portali, più tempo con i clienti
+              </p>
+            </div>
+          </div>
+
+          <div class="why-card">
+            <div class="why-content">
+              <div class="why-emoji">📈</div>
+              <div class="why-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <polyline
+                    points="22,6 13.5,14.5 8.5,9.5 2,16"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <polyline
+                    points="16,6 22,6 22,12"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="why-title">
+                Aiuta a offrire un servizio migliore ai clienti
+              </h3>
+              <p class="why-description">
+                Risultati più precisi e risposte più veloci alle richieste
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section">
+      <div class="container">
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <svg
+              class="quote-icon"
+              width="48"
+              height="48"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M3 21C3 21 9 15 9 9C9 6 6 6 6 6C6 6 6 9 4 9C2 9 2 7 2 7C2 4 5 4 5 4C8 4 11 7 11 12C11 17 3 21 3 21Z"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <path
+                d="M13 21C13 21 19 15 19 9C19 6 16 6 16 6C16 6 16 9 14 9C12 9 12 7 12 7C12 4 15 4 15 4C18 4 21 7 21 12C21 17 13 21 13 21Z"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+            </svg>
+
+            <blockquote class="testimonial-quote">
+              "La cosa più utile che ho visto da anni. È come avere un
+              assistente dedicato solo alla ricerca."
+            </blockquote>
+
+            <div class="testimonial-stars">
+              <svg
+                class="star"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <polygon
+                  points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"
+                />
+              </svg>
+              <svg
+                class="star"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <polygon
+                  points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"
+                />
+              </svg>
+              <svg
+                class="star"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <polygon
+                  points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"
+                />
+              </svg>
+              <svg
+                class="star"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <polygon
+                  points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"
+                />
+              </svg>
+              <svg
+                class="star"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <polygon
+                  points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"
+                />
+              </svg>
+            </div>
+
+            <div class="testimonial-author">
+              <p class="author-name">Agente immobiliare</p>
+              <p class="author-location">Roma</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Domande Frequenti</h2>
+          <p class="section-subtitle">Le risposte che cerchi</p>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-card">
+            <div class="faq-content">
+              <div class="faq-emoji">💻</div>
+              <div class="faq-text">
+                <div class="faq-question-wrapper">
+                  <svg
+                    class="faq-question-icon"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M9.09 9A3 3 0 0 1 12 6C13.66 6 15 7.34 15 9C15 10.66 13.66 12 12 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                    <line
+                      x1="12"
+                      y1="17"
+                      x2="12.01"
+                      y2="17"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <h3 class="faq-question">Serve installare qualcosa?</h3>
+                </div>
+                <div class="faq-answer-wrapper">
+                  <svg
+                    class="faq-check-icon"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 11.08V12A10 10 0 1 1 5.93 7.05"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M22 4L12 14.01L9 11.01"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <p class="faq-answer">No, tutto online.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <div class="faq-content">
+              <div class="faq-emoji">💰</div>
+              <div class="faq-text">
+                <div class="faq-question-wrapper">
+                  <svg
+                    class="faq-question-icon"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="M9.09 9A3 3 0 0 1 12 6C13.66 6 15 7.34 15 9C15 10.66 13.66 12 12 12"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                    <line
+                      x1="12"
+                      y1="17"
+                      x2="12.01"
+                      y2="17"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <h3 class="faq-question">È gratis?</h3>
+                </div>
+                <div class="faq-answer-wrapper">
+                  <svg
+                    class="faq-check-icon"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M22 11.08V12A10 10 0 1 1 5.93 7.05"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M22 4L12 14.01L9 11.01"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <p class="faq-answer">
+                    Stiamo offrendo l'accesso gratuito alla demo in cambio di
+                    feedback.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-content">
+            <div class="cta-header">
+              <svg
+                class="cta-icon"
+                width="64"
+                height="64"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M21 15A2 2 0 0 1 19 17H7A2 2 0 0 1 5 15V5A2 2 0 0 1 7 3H19A2 2 0 0 1 21 5Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <polyline
+                  points="10,9 9,9 8,9"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="M16 10.5C16 13.5 13 16 9.5 16C6 16 3 13 3 9.5C3 6 6 3 9.5 3C13 3 16 6 16 10.5Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <h2 class="cta-title">Aiutaci a migliorare!</h2>
+              <p class="cta-subtitle">
+                Dicci cosa usi oggi e ricevi accesso prioritario alla demo
+              </p>
+            </div>
+
+            <div class="cta-highlight">
+              <div class="cta-highlight-content">
+                <svg
+                  class="cta-users-icon"
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 21V19A4 4 0 0 0 16 15H8A4 4 0 0 0 4 19V21"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <circle
+                    cx="12"
+                    cy="7"
+                    r="4"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+                <span class="cta-highlight-title"
+                  >Partecipa alla community dei beta tester</span
+                >
+              </div>
+              <p class="cta-highlight-description">
+                I tuoi feedback ci aiuteranno a creare lo strumento perfetto per
+                il settore immobiliare
+              </p>
+            </div>
+
+            <button class="btn btn-cta-final">
+              💬 COMPILA IL QUESTIONARIO
+              <svg
+                class="cta-arrow"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <line
+                  x1="5"
+                  y1="12"
+                  x2="19"
+                  y2="12"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <polyline
+                  points="12,5 19,12 12,19"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+            </button>
+
+            <p class="cta-note">Richiede solo 2 minuti del tuo tempo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <div class="footer-logo-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M3 12L5 10L12 3L19 10L21 12"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M5 12V19C5 19.5523 5.44772 20 6 20H9M19 12V19C19 19.5523 18.5523 20 18 20H15"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <span class="footer-title">AI RealEstate Finder</span>
+            </div>
+            <p class="footer-description">
+              La piattaforma AI che rivoluziona la ricerca immobiliare per i
+              professionisti del settore.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <h3 class="footer-section-title">Link Utili</h3>
+            <div class="footer-link-list">
+              <a href="#features" class="footer-link">Funzionalità</a>
+              <a href="#benefits" class="footer-link">Vantaggi</a>
+              <a href="#testimonials" class="footer-link">Testimonianze</a>
+              <a href="#faq" class="footer-link">FAQ</a>
+            </div>
+          </div>
+
+          <div class="footer-contact">
+            <h3 class="footer-section-title">Contatti</h3>
+            <div class="footer-contact-list">
+              <div class="footer-contact-item">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <polyline
+                    points="22,6 12,13 2,6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+                <span>info@airealestafinder.com</span>
+              </div>
+              <div class="footer-contact-item">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M22 16.92V19A2 2 0 0 1 20.11 21C19.05 21.11 18.09 20.67 17.31 20C15.5 18.63 14.07 16.81 13.11 14.73C12.27 12.33 12.27 9.67 13.11 7.27C14.07 5.19 15.5 3.37 17.31 2C18.09 1.33 19.05 0.89 20.11 1C21 1.11 22 1.11 22 2.08V4.16"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+                <span>+39 02 1234 5678</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            © 2024 AI RealEstate Finder. Tutti i diritti riservati.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
