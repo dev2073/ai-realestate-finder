@@ -84,12 +84,15 @@ document.addEventListener("DOMContentLoaded", function () {
     button.addEventListener("click", function () {
       // Here you would typically redirect to your survey/form
       // For now, we'll just show an alert
-      alert(
-        "Reindirizzamento al questionario...\n\nIn una implementazione reale, questo porterebbe al tuo form di feedback."
-      );
+      //alert(
+      //"Reindirizzamento al questionario...\n\nIn una implementazione reale, questo porterebbe al tuo form di feedback.";
+      //);
 
       // Example of actual redirect:
-      // window.open('https://your-survey-link.com', '_blank');
+      window.open(
+        "https://docs.google.com/forms/d/e/1FAIpQLSd8lLIrES45T_xkKM8m2IVn3oMF_VzVNCQKLowS_PvpcN0hMw/viewform",
+        "_blank"
+      );
     });
   });
 
